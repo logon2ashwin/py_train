@@ -1,0 +1,8 @@
+langchain
+langchain_community
+langchain-openai
+langchain-google-genai
+python-dotenv
+requests
+langchain-google-vertexai
+ollama
